@@ -73,7 +73,6 @@ The `.dat` files contain sample data: 10 flights, 20 tickets and 43 bags.
 | `flights.dat` | Saved flight records |
 | `tickets.dat` | Saved ticket records |
 | `baggage.dat` | Saved baggage records |
-| `Fly IoBM Project Report.docx` | The project report |
 
 ## Concepts Used
 
